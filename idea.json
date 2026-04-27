@@ -1,0 +1,14 @@
+{
+  "equipment": [
+    {"id": 1, "name": "Oscilloscope", "category": "Measurement", "total_qty": 5, "available_qty": 3},
+    {"id": 2, "name": "Multimeter", "category": "Measurement", "total_qty": 10, "available_qty": 8},
+    {"id": 3, "name": "Raspberry Pi 4", "category": "Computing", "total_qty": 4, "available_qty": 2},
+    {"id": 4, "name": "Soldering Iron", "category": "Tools", "total_qty": 15, "available_qty": 12}
+  ],
+  "users": [
+    {"id": 1, "username": "admin", "role": "admin"},
+    {"id": 2, "username": "mentor1", "role": "mentor"},
+    {"id": 3, "username": "student1", "role": "student"}
+  ]
+}
+

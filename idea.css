@@ -1,0 +1,34 @@
+/* IdeaLab Inventory - Custom Styles */
+:root {
+  --primary-color: #0d6efd;
+  --lab-blue: #1e3a8a;
+  --success: #198754;
+  --danger: #dc3545;
+  --warning: #ffc107;
+  --light-bg: #f8f9fa;
+}
+
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, var(--lab-blue) 0%, #3b82f6 100%); min-height: 100vh; }
+.navbar { box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.card { border: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 10px; }
+.card-header { background: linear-gradient(45deg, var(--primary-color), var(--lab-blue)); color: white; font-weight: bold; }
+.btn-equipment { background: linear-gradient(45deg, var(--success), #20c997); border: none; }
+.status-pending { background-color: #ffc107; color: black; }
+.status-mentor_approved { background-color: #0dcaf0; }
+.status-admin_sanctioned { background-color: var(--success); }
+.status-rejected { background-color: var(--danger); }
+.status-returned { background-color: #6c757d; }
+.equipment-card { transition: transform 0.2s; }
+.equipment-card:hover { transform: translateY(-5px); }
+.table th { background: var(--lab-blue); color: white; }
+.modal-header { background: var(--lab-blue); color: white; }
+.toast { position: fixed; top: 20px; right: 20px; z-index: 1100; }
+
+#dashboard { display: none; }
+.login-container { max-width: 400px; margin: 100px auto; }
+
+/* Role-specific */
+.student-section, .mentor-section, .admin-section { display: none; }
+.search-box { margin-bottom: 20px; }
+.qty-badge { font-size: 0.8em; font-weight: bold; }
+@media (max-width: 768px) { .container { padding: 10px; } }
